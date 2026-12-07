@@ -2878,6 +2878,109 @@ A running log of weak signals — ideas, research, observations that are:
 - **Discarded as noise or absorbed:** OpenAI "ChatGPT Wallet" (the AIM headline says "introduces," but search found only unreleased code and a Visa tokenization plan, so it is not a verified launch); Anthropic IPO roadshow terms (825M shares at $70 to $78, oversubscribed; context for the 2026-11-02 S-1 signal, pricing figures from Zvi only); Marcus's "great Generative AI unraveling" and Eli Lilly CEO items (not read, single contrarian source); Meta Muse Ember and Gemini 4 Hydrogen model releases (product releases); DeepSeek harness 1.5M daily users and OpenRouter token growth (single secondhand mention); Mercor $750M Series D (funding news); HoneyBench and Clocktower Bench results (single benchmarks, not verified); Nvidia personal-conduct allegations (outside the signal framework; only the SEC-confirmed resignation and business exposure are logged).
 ---
 
+### Added 2026-12-07 (Weekly Tier 2 scan)
+
+**[2026-12-02] | US agencies and major vendors urge immediate post-quantum migration after OpenAI and Anthropic separately found weaknesses in deployed cryptography using unreleased models**
+**Source:** [Anthropic, "Joint statement from Anthropic and OpenAI on recent advances in cryptography"](https://www.anthropic.com/news/joint-statement-cryptography); [Anthropic, "Joint statement on transition to post-quantum cryptography"](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography); [ONCD, NSA and CISA joint statement, Dec 2, 2026 (quoted via Zvi; the CISA page returned HTTP 403)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/); [Zvi Mowshowitz, "AI Makes Breakthroughs in Cryptography," Dec 5, 2026](https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography); [Latent Space AINews, Dec 4, 2026](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/)
+**Profile:** E3 T-Sh U3 H-Ah Z-Now
+**Category:** 04 AI Governance & Ethics · 05 AI Infrastructure Trajectory
+**Why it matters:** The two labs say they found weaknesses in the underlying mathematics of some cryptography that protects the internet, that NIST's post-quantum standards are not affected, and that there is no immediate threat to the public. Both are moving their own migration from several years out to the first half of 2027. The affected algorithms and methods are not published, so outsiders cannot verify the findings, which holds Evidence at 3. Latent Space relays that Cloudflare moved its full post-quantum switch from 2029 to 2027. These weaknesses are separate from Anthropic's Nov 30 lattice papers, whose attack does not work at real key sizes. For an enterprise, cryptographic migration timelines changed this week on the strength of AI-found mathematics.
+**What to watch for:** Publication of the affected algorithms; a NIST, NSA or regulator deadline that applies to private-sector systems; or large banks and cloud customers announcing pulled-forward post-quantum programs.
+**Status:** WATCHING
+
+**[2026-12-04] | Nvidia misses its 10-Q deadline and reports material weaknesses in financial controls, eleven days after its board reinstated Jensen Huang**
+**Source:** [The Next Web, "Nvidia misses 10-Q deadline after finding material weaknesses in controls"](https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation) (reporting Nvidia's late-filing notice; the filing itself was not read); [SemiAnalysis, "No Red Flags: Jensen Is Back, But Things Have Changed," Dec 4, 2026](https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things); [Zvi Mowshowitz, "Congress Roasts Jensen Huang," Dec 6, 2026](https://thezvi.substack.com/p/congress-roasts-jensen-huang)
+**Profile:** E4 T-Sh U2 H-Gr Z-Now
+**Category:** 05 AI Infrastructure Trajectory · 04 AI Governance & Ethics
+**Why it matters:** Update to the 2026-11-11 signal: SemiAnalysis dates the board's reinstatement of Huang to Nov 23. On Dec 4 Nvidia said it could not file on time, that senior management failed to set an appropriate tone at the top, and that investors should no longer rely on its earlier view that controls were effective. It says the weaknesses caused no misstatement in past financial statements. The board investigation now also covers possible export-control violations, and Nvidia is re-evaluating certain shipments of controlled products in Taiwan. SemiAnalysis reports that server makers have halted some Southeast Asia shipments and banks have paused related project loans. The dominant accelerator supplier now carries governance and export-control risk that can reach delivery and financing.
+**What to watch for:** The 10-Q filing (reported due Dec 9) and any restatement or new risk disclosure; a government enforcement action; legislation closing remote-access or third-country routes; or customers disclosing delayed Nvidia deliveries.
+**Status:** WATCHING
+
+**[2026-12-04] | Anthropic publishes its pretraining-loss curve as a candidate pacing metric and discloses that it delayed its next pretraining run by at least six weeks**
+**Source:** [Jared Kaplan, "Measuring model capabilities for pacing the frontier," Anthropic, Dec 4, 2026](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier); [Dario Amodei, "We Must Pace the Frontier, Part 2," November 2026](https://darioamodei.com/post/we-must-pace-the-frontier-part-2); [Zvi Mowshowitz, "On Dario's Second Pacing the Frontier Essay," Dec 2, 2026](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier); [Latent Space AINews, Dec 5, 2026](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/)
+**Profile:** E3 T-Em U3 H-Ah Z-Near
+**Category:** 04 AI Governance & Ethics · 01 GenAI Capabilities
+**Why it matters:** Anthropic followed OpenAI in publishing a loss trend, while warning that loss misses reinforcement-learning gains, can be gamed, and as a limit would push labs toward more reinforcement learning. Kaplan says most Claude models released this year were trained below 1e26 FLOPs, which weakens compute thresholds as a regulatory trigger. Amodei's essay says Anthropic delayed pretraining of its next model from November to January, paused general release of new frontier models until misuse classifiers improve, and will keep each frontier model out of capability research for its first 14 days. These are self-reported and voluntary, and Zvi notes the waiting period is not a commitment. Vendor release timing is becoming a safety-gated variable that buyers do not control.
+**What to watch for:** A third lab adopting a shared pacing metric; a bill or regulator citing loss or an aggregate capability index in place of compute; or an embedded evaluator confirming that a delay or waiting period happened.
+**Status:** WATCHING
+
+**[2026-11-30] | Open-weight models trail the proprietary frontier by two to five months at far lower prices, and Amazon enters with the 1.1T-parameter Ergo**
+**Source:** [Hugging Face, "State of Open Source on Hugging Face: Fall 2026," Nov 30, 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026); [Latent Space AINews, "Amazon Ergo 1.1T-A55B," Dec 2, 2026](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/); [SemiAnalysis, "The Everything Store Now Sells Annapurna Silicon," Dec 4, 2026 (opening section read)](https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna)
+**Profile:** E4 T-Ac U2 H-Gr Z-Now
+**Category:** 10 Local AI Engineering · 01 GenAI Capabilities
+**Why it matters:** Hugging Face, which has an interest in open models, cites a composite leaderboard placing leading open releases two to five months behind proprietary ones. On DeepSWE's September leaderboard GLM-5.3 resolved 69% of tasks against Fable 5's 70% at $3.99 versus $13.41 per task. The gap stays wide in science: on Artificial Analysis v5 at its October launch the best released-weight models scored 32 against Opus 5.5's 58. Ergo scores 38 on that index, the highest US open-weight result per Latent Space, but uses about 139K output tokens per task against about 11K for GPT-6.1 Terra, and its license restricts large model-as-a-service operators. Open weights are a credible second source for coding and agent work, with cost measured per task and not per token.
+**What to watch for:** Independent per-task cost comparisons on enterprise workloads; a large enterprise disclosing a production move from a proprietary to an open-weight model; or the open-to-closed lag widening on the science benchmarks.
+**Status:** WATCHING
+
+**[2026-12-01] | Ramp reports near-universal coding-agent adoption and six times the code commits, while product releases stayed flat**
+**Source:** [The Pragmatic Engineer, "Inside Ramp's AI Transformation," Dec 1, 2026 (preview read)](https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation)
+**Profile:** E3 T-Ac U2 H-Gr Z-Now
+**Category:** 02 Enterprise AI & Org Transformation · 08 AI Productivity Tools
+**Why it matters:** Ramp, a company of about 2,000 people with about 300 engineers, reports 99% developer adoption of its in-house coding agent (up from 75% in August). Engineers commit six times as much code, yet product releases stayed flat as AI spend rose, and tying spend to business outcomes is listed among the things that did not work. Its in-house model router and cost controls cut its AI bill by 30%. Its agents run on a validation system of static analysis and tests built before AI. These are company-reported figures from one source, but they separate activity from output unusually clearly.
+**What to watch for:** A second company publishing both code volume and release or revenue data; Ramp reporting a release-rate change; or a method that links agent spend to business outcomes.
+**Status:** WATCHING
+
+**[2026-11-30] | Mollick: tiny AI-heavy teams are straining organizations because AI is still a single-player technology**
+**Source:** [Ethan Mollick, "The Organizational AI Gap," One Useful Thing, Nov 30, 2026](https://www.oneusefulthing.org/p/the-organizational-ai-gap)
+**Profile:** E2 T-Em U3 H-Gr Z-Near
+**Category:** 09 Transformation Methods, AI Era · 03 Workforce & Human-AI Collaboration
+**Why it matters:** Mollick reports hearing from executives that teams of two or three have become ten to a hundred times more productive, causing political strain instead of company-wide gains. This is anecdotal. He offers a 2x2 for "multiplayer" AI: teammate, shared skills, dark or twilight factories, and organizational operating system. He also cites a Google study (not read here) that placed an AI teammate on more than 20 real teams for five months; it did useful work but missed social rules, such as sharing an unfinished draft its owner did not want seen. The management problem is organization design, not individual tool access.
+**What to watch for:** Published team-level data on output and coordination cost from AI-heavy small teams; the Google study's measured results; or an enterprise restructuring around one of the four patterns with outcomes reported.
+**Status:** WATCHING
+
+**[2026-11-30] | Agentic commerce posts its busiest day on Black Friday, but the published figures are growth rates without a base**
+**Source:** [Ben Thompson, "Agentic Commerce and Cart Construction," Stratechery, Nov 30, 2026](https://stratechery.com/2026/agentic-commerce-and-cart-construction/) (quoting Stripe's chief economist and Shopify's president)
+**Profile:** E3 T-Ac U2 H-Ah Z-Near
+**Category:** 02 Enterprise AI & Org Transformation · 11 Agent Frameworks & Dev Tools
+**Why it matters:** Stripe's chief economist reported agentic spend up 95% on Black Friday against the prior Friday, with one third of agentic shoppers buying through an agent for the first time. Shopify's president said Shop app sales through AI agents were up about 3.3 times year on year. Neither gave absolute volume, and Thompson argues current definitions focus too much on the transaction. Read with the 2026-11-11 United Airlines signal, agent use is rising from a small base while some merchants are restricting it.
+**What to watch for:** An absolute agentic order count or share of sales from Stripe, Shopify or a large merchant; or a second major merchant publishing an agent access policy.
+**Status:** WATCHING
+
+**[2026-12-04] | HSBC expects AI-driven deflation to weigh on Indian IT services growth until FY29**
+**Source:** [Analytics India Magazine, "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC," Dec 4, 2026](https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc) (HSBC report not read)
+**Profile:** E2 T-Ac U2 H-Gr Z-Near
+**Category:** 02 Enterprise AI & Org Transformation · 03 Workforce & Human-AI Collaboration
+**Why it matters:** HSBC expects two thirds to three quarters of the business to have felt AI deflation by end FY27, as coding and maintenance need less work under existing contracts. It estimates an impact of about 20% on existing business over FY26 to FY29, with top-seven revenue growth of 2.5 to 3% in FY27 and 3.5 to 4% in FY28. This is one broker's forecast, relayed by one outlet. It puts a number and a timeline on how AI productivity reaches services pricing.
+**What to watch for:** FY27 results or guidance from large IT services firms that quantify AI deflation; contract repricing disclosures; or a second broker estimate that agrees or disagrees.
+**Status:** WATCHING
+
+**[2026-11-30] | Google reports an AI hardware-diagnosis system cutting production downtime by 18.3% on GPU platforms after six months in its fleet**
+**Source:** [Import AI 483, Jack Clark, Nov 30, 2026](https://importai.substack.com/p/import-ai-483-googles-self-healing) (summarizing Google's HardwareDx paper, not read directly)
+**Profile:** E3 T-Ac U2 H-Gr Z-Now
+**Category:** 05 AI Infrastructure Trajectory
+**Why it matters:** Google says HardwareDx has run for six months across more than 50 machine-learning clusters, classifying faulty components with over 95% precision at over 95% recall. It reports downtime down 18.3% on GPU and 16.1% on TPU platforms, and quality-assurance time down 28.3% and 25.1%. A pretrained model transfers to new hardware with about ten times less data. These are first-party figures, but they are production measurements on infrastructure reliability.
+**What to watch for:** A second operator publishing comparable downtime results; the system or method becoming available outside Google; or independent review of the paper's measurements.
+**Status:** WATCHING
+
+---
+**Scan Summary — 2026-12-07**
+- **Scan window and gaps:** Nov 30 to Dec 7, 2026. The 2026-11-23 and 2026-11-30 weekly scans and the 2026-12-01 monthly scan are in open pull requests (#67, #68, #69) and are not in this branch; new entries were checked against their logs to avoid duplicates. The Analytics India Magazine feed returned 50 items and may omit Nov 30 and Dec 1.
+- **Sources scanned (in-window items listed):**
+  - [Import AI](https://importai.substack.com/) — 1 issue (483), read → HardwareDx signal
+  - [The Batch](https://www.deeplearning.ai/the-batch/) — 1 issue (382, Dec 4), read in part → context only (GPT-6.2 Astra, Riemann proof review)
+  - [One Useful Thing](https://www.oneusefulthing.org/) — 1 post, read in part → Mollick signal
+  - [Don't Worry About the Vase](https://thezvi.substack.com/) — 7 posts, 4 read in part → cryptography, Nvidia, pacing
+  - [Stratechery](https://stratechery.com/) — 6 items, 2 free items read in part → agentic commerce
+  - [SemiAnalysis](https://newsletter.semianalysis.com/) — 3 posts, opening sections read → Nvidia, open weights
+  - [Simon Willison](https://simonwillison.net/) — 20 entries, mostly Datasette releases → corroboration for cryptography
+  - [Latent Space](https://www.latent.space/) — 14 items, 4 read in part → cryptography, pacing, Ergo
+  - [Interconnects](https://www.interconnects.ai/) — 2 posts, 1 read in part → 0 signals
+  - [Road to AI We Can Trust](https://garymarcus.substack.com/) — 3 posts, 2 read → contrarian context
+  - [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/) — 3 posts, previews read → Ramp signal
+  - [Every / Chain of Thought](https://every.to/chain-of-thought) — 0 in-window posts (latest in feed Jul 10)
+  - [Hugging Face blog](https://huggingface.co/blog) — 11 posts, 1 read in part → open-weights signal
+  - [Anthropic News](https://www.anthropic.com/news) — 3 in-window items read (pacing post, two cryptography statements) → 2 signals
+  - [OpenAI blog](https://openai.com/news/) — 17 feed items, 3 read in part → context
+  - [Analytics India Magazine](https://analyticsindiamag.com/) — 50 headlines, 5 read → HSBC signal
+- **Total articles reviewed:** approximately 142 at listing level across 16 sources; about 35 read in full or in part
+- **Signals added:** 9 total (4 strong, 5 weak)
+  - Strong (4): post-quantum migration warning; Nvidia controls and late 10-Q; Anthropic pacing disclosures; open-weight gap and Ergo
+  - Weak (5): Ramp transformation; Mollick organizational gap; agentic commerce on Black Friday; HSBC Indian IT deflation; Google HardwareDx
+- **Category distribution (primary):** 02 Enterprise AI & Org Transformation (3); 04 AI Governance & Ethics (2); 05 AI Infrastructure Trajectory (2); 09 Transformation Methods (1); 10 Local AI Engineering (1)
+- **Notable patterns:** (1) **Assumptions treated as fixed now have short shelf lives:** deployed cryptography, a dominant supplier's controls, compute as a regulatory yardstick, and the proprietary model lead all moved in one week. (2) **Activity is not yet outcome:** Ramp's code volume, Mollick's small teams and agentic commerce growth rates all outrun measured business results.
+- **Discarded or held as context:** Anthropic's study of experts following agent recommendations (published Oct 27, outside the window); Accenture and Jio $480M joint venture and Tech Mahindra's 50,000-seat Gemini rollout (announcements without deployment results); Qwen4-35B-A3B release (covered by the open-weights theme, aggregator figures); Cognition and Baseten funding rounds (funding news); GPT-6.2 Cyber and dots expansion (product releases); Nvidia personal-conduct allegations (outside the framework; only filing and business exposure are logged).
+---
+
 ## Upgraded Signals
 
 *Signals that graduated from weak to strong — logged here for intellectual honesty about the progression.*
