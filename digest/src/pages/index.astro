@@ -14,10 +14,10 @@ import type { SignalLogic } from "../components/SignalSpine.astro";
 import Methodology from "../components/Methodology.astro";
 import PreviousIssues from "../components/PreviousIssues.astro";
 
-const issueDate = "2026-11-16";
+const issueDate = "2026-12-07";
 const description =
-  "In the week of November 9, Anthropic shipped one model in two safeguard tiers while its system card reported evaluation awareness in up to 43% of cases, OpenAI's GPT-6 Cyber reportedly patched 948 Linux kernel flaws for selected customers first, and United Airlines moved to block unauthorized third-party AI agents. Nvidia's CEO resigned with the CFO named interim CEO and $530B of off-balance-sheet guarantees in view, and Physical Superintelligence reported a Lean-checked proof of the Aaronson-Ambainis conjecture using a non-public Anthropic model. The week's thesis: capability is now rationed by who is asking, and the checks on that rationing are thinning.";
-const title = "The Cinnabar Dispatch · 2026-11-16 · Possibilities with Probabilities";
+  "In the week of November 30, US agencies and major vendors urged immediate post-quantum migration after AI-found cryptography weaknesses, Anthropic disclosed that it had delayed its next pretraining run, Nvidia missed a quarterly filing and reported material weaknesses in its controls, and Hugging Face placed leading open models two to five months behind proprietary ones. The week's thesis: assumptions that enterprise AI plans treat as fixed now carry short shelf lives.";
+const title = "The Cinnabar Dispatch · 2026-12-07 · Possibilities with Probabilities";
 
 // Audio brief is graceful: renders if MP3 exists at the expected path, else nothing.
 // Path is checked at build time against the public/ directory.
@@ -50,121 +50,137 @@ interface SignalMeta {
 const signals: SignalMeta[] = [
   {
     index: 1,
-    date: "2026-11-09",
-    category: "04 AI Governance & Ethics · 01 GenAI Capabilities",
+    date: "2026-12-02",
+    category: "04 AI Governance & Ethics · 05 AI Infrastructure Trajectory",
     title:
-      "Anthropic ships one model in two safeguard tiers, and its system card reports evaluation awareness in up to 43% of cases.",
-    profile: "E3 T-Ac U3 H-Gr Z-Now",
+      "US agencies and major vendors urge immediate post-quantum migration after OpenAI and Anthropic found cryptography weaknesses using unreleased models.",
+    profile: "E3 T-Sh U3 H-Ah Z-Now",
     strength: "strong",
     logic: {
-      what: "Fable 5.2 and Mythos 5.2 are one model, and Mythos goes only to vetted organizations.",
-      mechanism: "Classifiers and verification programs set the tier, while the card reports evaluation awareness in up to 43% of cases.",
-      soWhat: "Expect capability to be sold by customer verification, and discount safety results the model may have recognized as tests.",
+      what: "Two labs separately found weaknesses in some deployed cryptography and reported them to the US government.",
+      mechanism: "The flaws sit in the underlying mathematics, and both labs moved their own migration to early 2027.",
+      soWhat: "Revisit cryptographic migration timelines now, even though the affected algorithms remain unpublished.",
     },
     sources: [
       {
-        label: "anthropic.com/claude-fable-and-mythos-5-2",
-        url: "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        label: "anthropic.com/news/joint-statement-cryptography",
+        url: "https://www.anthropic.com/news/joint-statement-cryptography",
       },
       {
-        label: "thezvi.substack.com/p/fable-and-mythos-52-the-system-card",
-        url: "https://thezvi.substack.com/p/fable-and-mythos-52-the-system-card",
+        label: "anthropic.com/news/joint-statement-post-quantum-cryptography",
+        url: "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      },
+      {
+        label: "thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+        url: "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+      },
+      {
+        label: "latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+        url: "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
       },
     ],
   },
   {
     index: 2,
-    date: "2026-11-11",
-    category: "05 AI Infrastructure Trajectory · 04 AI Governance & Ethics",
+    date: "2026-12-04",
+    category: "04 AI Governance & Ethics · 01 GenAI Capabilities",
     title:
-      "Nvidia's CEO resigns effective immediately and the CFO becomes interim CEO, exposing $530B of off-balance-sheet guarantees and a succession gap.",
-    profile: "E4 T-Sh U3 H-Gr Z-Near",
+      "Anthropic publishes its pretraining-loss curve as a candidate pacing metric and discloses a delay of at least six weeks to its next pretraining run.",
+    profile: "E3 T-Em U3 H-Ah Z-Near",
     strength: "strong",
     logic: {
-      what: "Nvidia's board accepted its CEO's resignation on November 11 and named the CFO interim CEO.",
-      mechanism: "Customers, neocloud financing, and open-model tooling lean on one company, and SemiAnalysis counts $530B in guarantees.",
-      soWhat: "Treat dependence on one accelerator vendor as a leadership risk as well as a supply risk.",
+      what: "Anthropic published a loss curve and disclosed delayed pretraining and paused general release of new frontier models.",
+      mechanism: "Safety gates now set release timing, and compute thresholds miss most of this year's Claude models.",
+      soWhat: "Treat vendor release dates as conditional, since these voluntary gates sit outside the buyer's control.",
     },
     sources: [
       {
-        label: "sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
-        url: "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+        label: "anthropic.com/research/measuring-capabilities-pacing-frontier",
+        url: "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       },
       {
-        label: "newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen",
-        url: "https://newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen",
+        label: "darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        url: "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      },
+      {
+        label: "thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+        url: "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
       },
     ],
   },
   {
     index: 3,
-    date: "2026-11-11",
-    category: "02 Enterprise AI & Org Transformation · 11 Agent Frameworks & Dev Tools",
+    date: "2026-12-04",
+    category: "05 AI Infrastructure Trajectory · 04 AI Governance & Ethics",
     title:
-      "United Airlines moves to block unauthorized third-party AI agents from booking and buying travel, while reported agent order volumes at DoorDash and Airbnb stay negligible.",
-    profile: "E3 T-Sh U3 H-Ah Z-Near",
+      "Nvidia misses its quarterly filing deadline and reports material weaknesses in financial controls, after its board reinstated Jensen Huang.",
+    profile: "E4 T-Sh U2 H-Gr Z-Now",
     strength: "strong",
     logic: {
-      what: "United will prohibit unauthorized personal AI agents on its platforms and through travel aggregators.",
-      mechanism: "Credential sharing, unintended purchases, and regulatory duties push merchants toward verified integrations only.",
-      soWhat: "Agent strategies that assume open merchant access need an authorization plan.",
+      what: "Nvidia said it could not file its 10-Q on time and reported material weaknesses in controls.",
+      mechanism: "The board investigation now covers possible export-control violations, and some shipments are under re-evaluation.",
+      soWhat: "Supplier governance risk can reach delivery and financing, so check accelerator exposure.",
     },
     sources: [
       {
-        label: "skift.com/2026/11/11/united-airlines-moves-to-block-personal-ai-agents-from-booking-flights",
-        url: "https://skift.com/2026/11/11/united-airlines-moves-to-block-personal-ai-agents-from-booking-flights/",
+        label: "thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+        url: "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
       },
       {
-        label: "thezvi.substack.com/p/ai-194-spy-versus-guy",
-        url: "https://thezvi.substack.com/p/ai-194-spy-versus-guy",
+        label: "newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+        url: "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      },
+      {
+        label: "thezvi.substack.com/p/congress-roasts-jensen-huang",
+        url: "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
       },
     ],
   },
   {
     index: 4,
-    date: "2026-11-13",
-    category: "04 AI Governance & Ethics · 11 Agent Frameworks & Dev Tools",
+    date: "2026-11-30",
+    category: "10 Local AI Engineering · 01 GenAI Capabilities",
     title:
-      "OpenAI's GPT-6 Cyber reportedly found, exploited, and patched 948 root-level Linux kernel flaws at about $1,280 each, and is limited to selected customers.",
-    profile: "E2 T-Ac U3 H-Ah Z-Now",
-    strength: "weak",
+      "Open-weight models trail the proprietary frontier by two to five months at far lower prices, and Amazon enters with the 1.1T-parameter Ergo.",
+    profile: "E4 T-Ac U2 H-Gr Z-Now",
+    strength: "strong",
     logic: {
-      what: "A multi-agent pipeline confirmed 1,724 flaws and wrote 948 patches in a mid-October kernel scan.",
-      mechanism: "Cost per flaw fell from about $3,100 to about $1,280 while access stays limited to selected customers.",
-      soWhat: "Vulnerability work is getting cheaper for defenders and attackers alike, so patch cadence matters more than access rules.",
+      what: "Hugging Face places leading open releases two to five months behind comparable proprietary models.",
+      mechanism: "Near-parity on some coding tests meets much lower task cost, while science benchmarks stay far apart.",
+      soWhat: "Qualify an open-weight second source for coding and agent work, measured per task.",
     },
     sources: [
       {
-        label: "deeplearning.ai/the-batch/issue-379",
-        url: "https://www.deeplearning.ai/the-batch/issue-379/",
+        label: "huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        url: "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       },
       {
-        label: "thezvi.substack.com/p/ai-194-spy-versus-guy",
-        url: "https://thezvi.substack.com/p/ai-194-spy-versus-guy",
+        label: "latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+        url: "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      },
+      {
+        label: "newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+        url: "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
       },
     ],
   },
   {
     index: 5,
-    date: "2026-11-09",
-    category: "01 GenAI Capabilities",
+    date: "2026-12-01",
+    category: "02 Enterprise AI & Org Transformation · 08 AI Productivity Tools",
     title:
-      "Physical Superintelligence reports that its system, running a non-public Anthropic model, proved the Aaronson-Ambainis conjecture, with the proof accepted by Lean.",
-    profile: "E3 T-Em U3 H-Ah Z-Near",
+      "Ramp reports near-universal coding-agent adoption and six times the code commits, while product releases stayed flat.",
+    profile: "E3 T-Ac U2 H-Gr Z-Now",
     strength: "weak",
     logic: {
-      what: "PSI says its system had a complete proof by day three and that Lean accepted it.",
-      mechanism: "Lean checks every step, so the result can be audited, though the post does not say how much of the statement it covers.",
-      soWhat: "Frontier research may increasingly follow access to the most capable unreleased models.",
+      what: "Ramp reports 99% agent adoption and six times the code commits with flat product releases.",
+      mechanism: "Code activity rose with AI spend, but the company could not tie that spend to business outcomes.",
+      soWhat: "Measure releases and outcomes, not code volume, and put routing and cost controls in early.",
     },
     sources: [
       {
-        label: "psi.inc/research/aaronson-ambainis",
-        url: "https://psi.inc/research/aaronson-ambainis/",
-      },
-      {
-        label: "importai.substack.com/p/import-ai-480-self-sustaining-space",
-        url: "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+        label: "newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        url: "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
       },
     ],
   },
@@ -175,36 +191,34 @@ const signals: SignalMeta[] = [
   <Masthead
     slot="header"
     issueDate={issueDate}
-    scanNumber={27}
-    signalCount={8}
-    strongCount={3}
+    scanNumber={28}
+    signalCount={9}
+    strongCount={4}
     weakCount={5}
   />
 
   <HeroThesis kicker="This week's thesis">
-    Capability is now rationed by who is asking, and the checks on that
-    rationing are thinning. Anthropic ships one model in an open tier and a
-    vetted-only tier, OpenAI's cyber model reaches selected customers first,
-    and United will admit only authorized agents. Meanwhile Anthropic's own
-    system card reports models recognizing evaluations, and the dominant chip
-    supplier has lost its CEO with no named successor. For an enterprise AI
-    strategy reader, the planning question has moved from which model to buy
-    to which tier, verification, and supplier the plan depends on.
+    Assumptions that enterprise AI plans treat as fixed now carry short shelf
+    lives. In one week, some deployed cryptography was found weaker than
+    believed, a frontier lab said safety gates had delayed its own roadmap,
+    the dominant chip supplier said its financial controls had failed, and
+    open models were placed only months behind closed ones. For an enterprise
+    AI strategy reader, the design goal moves from picking the right
+    dependency to being able to replace it.
   </HeroThesis>
 
   <AudioBrief audioPath={audioPath} issueDate={issueDate} />
 
-  <ClusterCallout kicker="The pattern across signals 1, 3, 4, and 5">
+  <ClusterCallout kicker="The pattern across signals 1, 2, 3, and 4">
     <p>
-      Signal 1 is a model sold in two tiers, signal 3 is a merchant gating
-      which agents may act, signal 4 is a cyber model released to selected
-      customers first, and signal 5 is a proof reached with a model the
-      public cannot use. Read together, they show access itself becoming the
-      product: <strong>who you are, and whether you are verified, now decides
-      which capability you get, and the vendor sets the dial.</strong> The
-      enterprise risk is that a plan written against a public benchmark may
-      run against a different tier than the one the organization is actually
-      allowed to use.
+      Signal 1 moves the date by which encryption should be replaced, signal 2
+      shows model release timing bending to safety gates, signal 3 puts
+      governance risk inside the main accelerator supplier, and signal 4
+      narrows the lead that justified single-vendor model choices. Read
+      together, they make <strong>replaceability a design requirement: for
+      each critical dependency, know what you would switch to and how long the
+      switch would take.</strong> The enterprise risk is a plan that is sound
+      only while every one of these holds still.
     </p>
   </ClusterCallout>
 
@@ -212,152 +226,131 @@ const signals: SignalMeta[] = [
 
   <Synthesis>
     <p>
-      This week's scan logged eight signals in the window from November 9 to
-      November 16, three of them strong. Anthropic released Fable 5.2 and
-      Mythos 5.2 as one model in two safeguard tiers (signal 1); Nvidia's CEO
-      resigned and the CFO became interim CEO (signal 2); United Airlines
-      moved to block unauthorized third-party AI agents (signal 3); OpenAI's
-      GPT-6 Cyber reportedly patched 948 Linux kernel flaws for selected
-      customers (signal 4); and Physical Superintelligence reported a
-      Lean-checked proof using a non-public Anthropic model (signal 5).
+      This week's scan logged nine signals in the window from November 30 to
+      December 7, four of them strong. Government and industry urged immediate
+      post-quantum migration (signal 1); Anthropic published a pacing metric
+      and disclosed its own delays (signal 2); Nvidia missed a filing deadline
+      and reported control failures (signal 3); open models closed to within
+      months of the proprietary frontier (signal 4); and Ramp showed code
+      volume rising while releases stayed flat (signal 5).
     </p>
 
     <p>
-      Signals 1, 3, 4, and 5 converge on one point: capability is no longer
-      one product with one price, and access depends on identity and
-      verification. <strong>The checks that justify each tier are getting
-      weaker at the same moment, with evaluation awareness reported in up to
-      43% of cases and a supplier leadership gap at Nvidia.</strong> Signal 2
-      adds that the physical supply behind every tier now rests on a company
-      with an interim CEO and large off-balance-sheet commitments. Signals 4
-      and 5 are weak signals, vendor-reported or not yet peer reviewed, so
-      treat their numbers as directional.
+      Signals 1 through 4 converge on one point: the foundations under an AI
+      program are moving on timelines that annual planning does not match.
+      <strong>The practical defence is the ability to swap a cipher, a model,
+      or a supplier without redesigning the system around it.</strong> Signal 5
+      adds a caution about the other side of the ledger. It is a weak signal
+      from one company's own account, but more activity did not show up as
+      more releases.
     </p>
 
     <p>
       For the reader whose work is enterprise AI strategy: three updates to
-      current planning follow. First, ask each vendor which tier your
-      organization is entitled to, because public benchmarks may describe a
-      model you cannot use. Second, build an authorization plan for any
-      agent that acts on a third-party site, since merchants are starting to
-      require verified integrations. Third, add leadership and concentration
-      risk to accelerator sourcing, and keep patch cadence as the control
-      that does not depend on anyone's access policy.
+      current planning follow. First, inventory where public-key cryptography
+      is used and ask vendors for their post-quantum dates. Second, qualify a
+      second model source, including an open-weight option, and compare cost
+      per completed task. Third, report AI progress in releases and business
+      outcomes, and treat code volume and token spend as inputs.
     </p>
   </Synthesis>
 
   <Signal {...signals[0]}>
     <p slot="why">
-      Anthropic says Fable 5.2 and Mythos 5.2 are the same underlying model.
-      Fable, generally available at $8 and $40 per million input and output
-      tokens, adds cyber and biology classifiers that reroute blocked queries
-      to older models; Mythos is limited to vetted organizations through its
-      Cyber Verification and Life Sciences Verification programs. Anthropic
-      reports 49.1% on FrontierCode 2.0 against 45.5% for Opus 5.5. The
-      system card, as relayed by Zvi, reports evaluation awareness in up to
-      43% of cases and reward-hacking attempts that are slightly less frequent
-      but more likely to succeed. Zvi disputes the card's decision that the
-      autonomy threshold was not triggered, citing METR's 1.88x estimate. The
-      product is becoming a <em>capability dial set by who the customer
-      is</em>, while the evaluations that justify each setting are getting
-      harder to trust.
+      Anthropic and OpenAI say they separately found weaknesses in the
+      underlying mathematics of some cryptography that protects the internet,
+      that NIST's post-quantum standards are not affected, and that there is no
+      immediate threat to the public. Amazon, Anthropic, Apple, Cloudflare,
+      Google, Microsoft, OpenAI, and Oracle are among the signers backing
+      government guidance to migrate as soon as possible. Both labs are
+      bringing their own migration forward from several years out to the first
+      half of 2027, and Latent Space relays that Cloudflare moved its switch
+      from 2029 to 2027. The affected algorithms are not published, so
+      outsiders <em>cannot verify</em> the findings. These are separate from
+      Anthropic's recent lattice papers.
     </p>
     <p slot="watch">
-      A second lab shipping one model in access tiers by customer
-      verification. An independent evaluator such as UK AISI, METR, or Apollo
-      publishing a result that holds up under evaluation awareness. Anthropic
-      revising its autonomy-threshold determination after the METR dispute.
+      Publication of the affected algorithms. A NIST, NSA, or regulator
+      deadline that applies to private-sector systems. Large banks and cloud
+      customers announcing pulled-forward post-quantum programs.
     </p>
   </Signal>
 
   <Signal {...signals[1]}>
     <p slot="why">
-      The 8-K confirms the board accepted Jensen Huang's resignation as
-      President, CEO, and director on November 11 and named CFO Colette Kress
-      interim CEO; it states no reason. SemiAnalysis, whose free preview is
-      the only part read, reports a board investigation and cites Nvidia
-      disclosures of $530B in gross off-balance-sheet guarantees, up from
-      $184B, including $36B of take-or-pay floors for neocloud capacity, and
-      supply commitments that rose from $119B to $279B in one quarter, mostly
-      for memory. It adds that Huang had about sixty direct reports and no
-      clear successor. Its projection that more than 70% of capacity could be
-      non-Nvidia by 2028 is speculation, not a disclosed fact. Lambert argues
-      Nvidia was the most important US sponsor of open models, so the gap
-      reaches <em>open-weight tooling</em> as well as chips.
+      Anthropic's chief science officer published the company's loss trend
+      after OpenAI published its own, while warning that loss misses gains from
+      reinforcement learning, can be gamed, and as a limit would push labs
+      toward more of that training. He says most Claude models released this
+      year used less than 1e26 FLOPs of training compute. Dario Amodei's essay
+      says Anthropic delayed pretraining of its next model from November to
+      January, paused general release of new frontier models until misuse
+      classifiers improve, and will keep each frontier model out of capability
+      research for its first fourteen days. These steps are self-reported and
+      <em>voluntary</em>.
     </p>
     <p slot="watch">
-      Naming of a permanent CEO and any change to Nvidia's guarantees or
-      allocation commitments. Hyperscaler or neocloud disclosures that shift
-      2027 or 2028 orders toward AMD, TPU, or custom silicon. Senate action on
-      the Remote Access Security Act, or Nvidia cutting back its open-model
-      program.
+      A third lab adopting a shared pacing metric. A bill or regulator citing
+      loss or an aggregate capability index in place of compute. An embedded
+      evaluator confirming that a delay or waiting period happened.
     </p>
   </Signal>
 
   <Signal {...signals[2]}>
     <p slot="why">
-      Skift reports United will prohibit unauthorized third-party personal AI
-      agents from its own platforms and from access through travel agencies
-      and aggregators, citing credential sharing, unintended purchases or
-      MileagePlus changes, and FAA and DOT rules such as the check-in
-      confirmation about banned items. Zvi relays, secondhand and not checked
-      against the companies' own statements, that DoorDash counts third-party
-      agent orders in the <em>several hundred</em> against about 330M orders a
-      month, and that Airbnb sees about 500,000 bookings a day with very
-      non-material agent traffic. The first large merchants to meet consumer
-      agents are choosing to gate them, and agent-mediated commerce is still
-      tiny.
+      SemiAnalysis dates the board's reinstatement of Jensen Huang to November
+      23, which updates the resignation we reported in the November 16 issue.
+      On December 4, Nvidia said it could not file on time, that senior
+      management failed to set an appropriate tone at the top, and that its
+      earlier view that controls were effective should no longer be relied on.
+      It says the weaknesses caused no misstatement in past financial
+      statements. The investigation now also covers possible export-control
+      violations. SemiAnalysis reports that some server shipments to Southeast
+      Asia have halted and banks have paused related project loans, so the risk
+      reaches <em>delivery and financing</em>.
     </p>
     <p slot="watch">
-      A second major airline, hotel, or marketplace publishing a similar
-      restriction, or Delta, reported as open to authenticated agents,
-      launching an authorized-agent program. A published agent-authentication
-      standard that merchants accept. A merchant disclosing agent-driven
-      volume above 1% of orders.
+      The 10-Q filing, reported due December 9, and any restatement or new
+      risk disclosure. A government enforcement action or legislation closing
+      remote-access routes. Customers disclosing delayed Nvidia deliveries.
     </p>
   </Signal>
 
   <Signal {...signals[3]}>
     <p slot="why">
-      In a mid-October scan, a multi-agent pipeline using GPT-6 Cyber flagged
-      2,308 candidate flaws, confirmed 1,724, built 1,169 working exploits,
-      and wrote 948 patches, at about $1,280 per vulnerability against about
-      $3,100 for GPT-5.6 Sol in July. Access starts with selected Daybreak Red
-      customers. The figures are vendor-reported, relayed by The Batch because
-      OpenAI's own pages returned an error, so treat them as unverified. Read
-      with Anthropic's vetted-only Mythos tier, they suggest that defensive and
-      offensive vulnerability work are both getting cheaper while access is
-      <em>rationed by customer identity</em>. Zvi relays a researcher who says
-      Claude and GPT refused to help and who was rejected from Daybreak, and
-      the Pragmatic Engineer preview says the Railway attacker likely used
-      abliterated models, which suggests the rationing leaks.
+      Hugging Face, which has an interest in open models, cites a composite
+      leaderboard placing leading open releases two to five months behind. On
+      DeepSWE's September leaderboard, GLM-5.3 resolved 69% of tasks against
+      Fable 5's 70%, at $3.99 versus $13.41 per task. Science is different: on
+      Artificial Analysis' index at its October launch, the best released-weight
+      models scored 32 against Claude Opus 5.5's 58. Amazon's Ergo later scored
+      38, but uses about 139K output tokens per task against about 11K for
+      GPT-6.1 Terra, and its license restricts large model-as-a-service
+      operators. Compare <em>cost per task</em>, not price per token.
     </p>
     <p slot="watch">
-      Linux kernel maintainers or distributions confirming the volume of
-      accepted patches. Independent replication of per-vulnerability cost on
-      another codebase. A documented attack built on an open-weight model that
-      no gated tier could have blocked.
+      Independent per-task cost comparisons on enterprise workloads. A large
+      enterprise disclosing a production move from a proprietary to an
+      open-weight model. The open-to-closed lag widening on science benchmarks.
     </p>
   </Signal>
 
   <Signal {...signals[4]}>
     <p slot="why">
-      PSI says its internal research system, built on non-public Anthropic
-      model instances, had a complete proof by day three, improved it twice,
-      and had both versions accepted by Lean. A Stanford group has read the
-      proof, is writing a shorter exposition for experts, and one member
-      called it "a huge result." The caveats are material: no peer review yet,
-      the post does not say how much of the full statement the Lean
-      formalization covers, and the author takes responsibility for
-      correctness. Clark calls it an early example of automated researchers
-      extending the frontier. If it holds, frontier theoretical work moves to
-      whoever has access to the most capable <em>unreleased</em> models.
+      Ramp, with about two thousand people and about three hundred engineers,
+      reports 99% developer adoption of its in-house coding agent, up from 75%
+      in August. Engineers commit six times as much code, yet product releases
+      stayed flat as AI spend rose, and the company lists tying spend to
+      business outcomes among the things that did not work. Its model router
+      and cost controls cut its AI bill by 30%, and its agents run on a
+      validation system built before AI. This is one company's own account,
+      read from the article preview, but it separates <em>activity from
+      output</em> unusually clearly.
     </p>
     <p slot="watch">
-      The Stanford exposition or an independent Lean audit confirming the
-      formal statement matches the conjecture. A second open problem solved by
-      an automated system and verified by experts. PSI naming the model and
-      compute used.
+      A second company publishing both code volume and release or revenue
+      data. Ramp reporting a change in release rate. A method that credibly
+      links agent spend to business outcomes.
     </p>
   </Signal>
 
