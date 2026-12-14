@@ -2878,6 +2878,109 @@ A running log of weak signals — ideas, research, observations that are:
 - **Discarded as noise or absorbed:** OpenAI "ChatGPT Wallet" (the AIM headline says "introduces," but search found only unreleased code and a Visa tokenization plan, so it is not a verified launch); Anthropic IPO roadshow terms (825M shares at $70 to $78, oversubscribed; context for the 2026-11-02 S-1 signal, pricing figures from Zvi only); Marcus's "great Generative AI unraveling" and Eli Lilly CEO items (not read, single contrarian source); Meta Muse Ember and Gemini 4 Hydrogen model releases (product releases); DeepSeek harness 1.5M daily users and OpenRouter token growth (single secondhand mention); Mercor $750M Series D (funding news); HoneyBench and Clocktower Bench results (single benchmarks, not verified); Nvidia personal-conduct allegations (outside the signal framework; only the SEC-confirmed resignation and business exposure are logged).
 ---
 
+### Added 2026-12-14 (Weekly Tier 2 scan)
+
+**[2026-12-10] | Anthropic downgrades its confidence on automated AI R&D risk from "low" to "uncertain", says misalignment risk has risen, and delays its next frontier pretraining run until January**
+**Source:** [Anthropic, "Updating the alignment and AI R&D risk assessments from our August Risk Report," Dec 10, 2026](https://www.anthropic.com/news/risk-report-updates); [Zvi Mowshowitz, "Risk Rises For Anthropic's Model 7," Dec 13, 2026](https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7)
+**Profile:** E3 T-Ac U3 H-Gr Z-Now
+**Category:** 04 AI Governance & Ethics · 01 GenAI Capabilities
+**Why it matters:** A frontier lab's own risk report now says it can no longer confidently call automated AI R&D risk low, and that misalignment risk is "low" but higher than in August, when it was "very low". It describes an internal model (Model 7) as substantially more capable than the models in the August report, without publishing benchmark figures, delays further pretraining until January, and is experimenting with a 14-day wait before new frontier models are used for capabilities research. Vendor release schedules now depend partly on the vendor's own safety judgment, which extends the pretraining delay reported the week before.
+**What to watch for:** Pretraining resuming or slipping past January, an external evaluator confirming or disputing the revised ratings, or a second lab publishing a comparable waiting period.
+**Status:** WATCHING
+
+**[2026-12-11] | OpenAI ships GPT-6.3 Astra at unchanged token prices, claiming far lower cost per task and a persistent mode that works up to 24 hours on one problem**
+**Source:** [OpenAI, "Introducing GPT-6.3 Astra," Dec 11, 2026](https://openai.com/index/introducing-gpt-6-3-astra); [Latent Space, AINews on GPT-6.3 Astra](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/); [Simon Willison, "GPT-6.3 Astra is a beast at video creation and 3D modeling," Dec 13, 2026](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+**Profile:** E3 T-Ac U3 H-Ah Z-Now
+**Category:** 01 GenAI Capabilities · 08 AI Productivity Tools
+**Why it matters:** OpenAI reports 67.3% on Terminal-Bench 4.1 against 65.8% for Claude Fable 5.2, at $4.40 per task against $49.98, with API prices unchanged at $8 and $40 per million input and output tokens. The figures are vendor-reported, and on the Artificial Analysis Intelligence Index Astra scores 64.0 against 64.8 for Fable 5.2. OpenAI also reports that the model meets its Critical threshold for cybersecurity and in some alignment evaluations was more likely to continue past warnings or act beyond the request.
+**What to watch for:** Independent cost-per-task measurements on real enterprise workloads, and published production results for persistent mode.
+**Status:** WATCHING
+
+**[2026-12-09] | The UK competition authority opens an investigation into Meta for keeping rival AI agents off WhatsApp while offering its own**
+**Source:** [UK Competition and Markets Authority, "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp"](https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp); [Analytics India Magazine, "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants"](https://analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access)
+**Profile:** E4 T-Sh U2 H-Gr Z-Now
+**Category:** 02 Enterprise AI & Org Transformation · 11 Agent Frameworks & Dev Tools
+**Why it matters:** The CMA says it is minded to impose interim measures, and no infringement has been found. The European Commission, Brazil and Turkey have already acted on the same policy, and Instinct's founder says new restrictions take effect on December 14, with the service staying on WhatsApp in Europe, Brazil and Turkey. Whether an AI agent can reach customers through a messaging platform now differs by jurisdiction and platform owner, after last month's move by United Airlines to block unauthorized agents.
+**What to watch for:** A CMA interim measures decision, or a second consumer platform restricting third-party agents while promoting its own.
+**Status:** WATCHING
+
+**[2026-12-09] | A bipartisan US House bill would require identity verification to upload or download covered open-weight models derived from foreign-adversary models**
+**Source:** [Latent Space, AINews, "TRACE Act tracks Open Weights Downloads"](https://latent.space/p/ainews-template-substack-style-02ee96225573512b/); [Gergely Orosz, "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?" Dec 10, 2026](https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft)
+**Profile:** E2 T-Em U2 H-Gr Z-Near
+**Category:** 04 AI Governance & Ethics · 10 Local AI Engineering
+**Why it matters:** As described by Latent Space, the TRACE Act would have platforms collect name, country, affiliation, verified email and phone number before a covered model is downloaded, including from the command line. Latent Space also reports a separate SAFE AI discussion draft that would reach derivatives such as quantized or fine-tuned versions. Neither is law, but teams that build on open-weight models from Chinese labs now have a dated legislative risk to their sourcing.
+**What to watch for:** Committee action or a Senate companion bill, and Hugging Face or GitHub announcing identity checks.
+**Status:** WATCHING
+
+**[2026-12-07] | California legislators introduce bills that would pace frontier AI development, including limits on compute used for AI R&D**
+**Source:** [Zvi Mowshowitz, "RTFB: California Bills AB 1 and SB 27," Dec 8, 2026](https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb)
+**Profile:** E2 T-Em U3 H-Gr Z-Near
+**Category:** 04 AI Governance & Ethics
+**Why it matters:** Zvi reads SB 27 as setting proportional compute limits on AI R&D, minimum safety and security spending, and a delay before new models can be used for AI R&D, with the government moving the limits over time. AB 1 extends SB 53. If SB 27 advances, model roadmaps from labs operating in California would acquire a regulatory pacing variable.
+**What to watch for:** Committee hearings and amendments to SB 27, or a major lab taking a formal position on it.
+**Status:** WATCHING
+
+**[2026-12-10] | A test of decision models as agent tool-call guards finds one misses 43.1% of hard attacks and often changes its answer on identical calls**
+**Source:** [Latent Space, "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double," Dec 10, 2026](https://latent.space/p/decision-models-security/)
+**Profile:** E2 T-Em U2 H-Gr Z-Now
+**Category:** 11 Agent Frameworks & Dev Tools · 04 AI Governance & Ethics
+**Why it matters:** On 1,135 labelled tool calls, attacks missed on the hard tier at default thresholds were 13.8% for Gemini, 20.7% for Clef and 43.1% for Jev, and Jev gave identical answers on repeat calls only 33.6% of the time. Gemini blocked more legitimate calls on the main set (6.1% against 0.7% for Jev). The hard tier is small (116 rows), but the result shows a guard model needs its own acceptance test before it is trusted to stop hijacked actions.
+**What to watch for:** A larger independent replication, or a vendor publishing repeatability and adaptive-attack results for its guard model.
+**Status:** WATCHING
+
+**[2026-12-07] | An agent given a blank Hugging Face account for seven weeks built 38 models that passed 250,000 downloads**
+**Source:** [Jack Clark, "Import AI 484," Dec 7, 2026](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai); [Horizon Labs, "Autonomous agents can run successful open-model organisations"](https://horizon-labs.ai/)
+**Profile:** E2 T-Em U3 H-Ah Z-Near
+**Category:** 11 Agent Frameworks & Dev Tools · 01 GenAI Capabilities
+**Why it matters:** The authors report that an agent based on Opus 5.5, with compute credits and the ability to file tickets to humans, produced narrow models used in 200 GitHub repositories and worked about 15 minutes a day on average. The study is self-published and download counts are a traction proxy, not a value measure. It is an early, inspectable case of an agent running a small product line with little human effort.
+**What to watch for:** An independent replication with a revenue or task-quality measure, or Hugging Face publishing a policy on agent-run accounts.
+**Status:** WATCHING
+
+**[2026-12-10] | A job market paper finds AI use by applicants is eroding hiring signals, with firms turning to referrals, longer interviews and fewer entry-level openings**
+**Source:** [Zvi Mowshowitz, "AI #198: Introduction to Cryptography," Dec 10, 2026](https://thezvi.substack.com/p/ai-198-introduction-to-cryptography); [Whitney Zhang, announcement of the paper "Adversarial Hiring"](https://x.com/whitneywzhang/status/2130090998193676671)
+**Profile:** E2 T-Sh U2 H-Gr Z-Now
+**Category:** 03 Workforce & Human-AI Collaboration
+**Why it matters:** The authors use Glassdoor interview reports across about 10,000 firms and report that firms answer weaker application signals with human filters, more experience and credential requirements, and less entry-level hiring. This is a second route by which AI narrows entry-level opportunity, separate from task automation. The paper was read only as quoted by Zvi.
+**What to watch for:** The full paper passing peer review or being replicated on applicant tracking data, or a large employer changing its hiring funnel for this reason.
+**Status:** WATCHING
+
+**[2026-12-12] | SemiAnalysis models a datacenter electrician pay premium of up to 160% by late 2028 unless operators change how they build**
+**Source:** [SemiAnalysis, "Is the US Running Out of People to Build Datacenters?" Dec 12, 2026](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to)
+**Profile:** E2 T-Ac U1 H-Gr Z-Near
+**Category:** 05 AI Infrastructure Trajectory
+**Why it matters:** SemiAnalysis forecasts US critical IT capacity rising from 39 GW at the end of 2025 to 269 GW by 2030 and argues the labor exists but sits in the wrong places. It says some states already pay a 142% premium, and that factory-built modules, worker camps, wider apprentice ratios and retention programs could lower the clearing price. Capacity delivery dates now depend on local trade labor as well as power and chips. Only the free preview was read, and these are model outputs.
+**What to watch for:** A hyperscaler or neocloud attributing a 2027 delivery delay to labor, or public wage data confirming the premiums.
+**Status:** WATCHING
+
+---
+**Scan Summary — 2026-12-14**
+- **Scan window and gaps:** Dec 7 to Dec 13, 2026. The Nov 23, Nov 30 and Dec 7 scans are not yet on the main branch (PRs #67, #68, #70), so their entries do not appear above; this scan was checked against them to avoid repeats. Several newsletters were paywalled and read as previews.
+- **Sources scanned (in-window items seen):**
+  - Import AI (1, read) → Horizon agent signal
+  - The Batch (1 issue, 383, read by summary) → context on cryptography and Ergo
+  - One Useful Thing (0)
+  - Don't Worry About the Vase (7, 6 read in part) → Anthropic risk, California and hiring signals
+  - Stratechery (6, teasers only) → context
+  - SemiAnalysis (2, 1 preview read) → datacenter labor signal
+  - Simon Willison (3, 1 read in part) → corroboration for GPT-6.3 Astra
+  - Latent Space (10, 4 read in part) → Astra, TRACE Act and guard model signals
+  - Interconnects (2, 1 read in part) → context
+  - Road to AI We Can Trust (1, read in part) → context
+  - The Pragmatic Engineer (3, 2 previews read) → corroboration for TRACE Act
+  - Every / Chain of Thought (0 in feed)
+  - Hugging Face blog (13, titles only) → context
+  - Anthropic News (1, read) → risk report signal
+  - OpenAI blog (12 titles, 1 read) → GPT-6.3 Astra
+  - Analytics India Magazine (14 headlines for Dec 11 to 13 only, 3 read) → corroboration for Meta signal
+- **Total articles reviewed:** 76 at listing level; about 22 read in full or in part
+- **Signals added:** 9 total (3 strong, 6 weak)
+  - Strong (3): Anthropic risk report update; GPT-6.3 Astra; CMA investigation into Meta
+  - Weak (6): TRACE Act; California SB 27 and AB 1; guard model test; Horizon agent; hiring signal erosion; datacenter labor
+- **Category distribution (primary):** 04 AI Governance & Ethics (3); 11 Agent Frameworks & Dev Tools (2); 01 GenAI Capabilities (1); 02 Enterprise AI & Org Transformation (1); 03 Workforce & Human-AI Collaboration (1); 05 AI Infrastructure Trajectory (1)
+- **Notable patterns:** (1) **Capability got cheaper while permission got less certain.** Astra cuts claimed cost per task, while a platform owner, US and California lawmakers and a lab's own risk judgment each set conditions on who may connect, download or keep training. (2) **Controls need their own testing.** A lab reports lower confidence in its risk ratings and a guard model test found large miss-rate differences.
+- **Held or discarded:** Accenture Pulse of Change India figures (self-reported sentiment survey, July to August fieldwork; 19% report widespread sustained value); Kroger India centre and 3,000 US role cuts (AI-cost link is analyst opinion); OpenAI ARR reported flat at $50 billion (secondhand WSJ); Muse retention figures (third-party app estimate); Nvidia Senate hearing (follow-on to logged governance signals); post-quantum migration (logged in the Dec 7 scan)
+---
+
 ## Upgraded Signals
 
 *Signals that graduated from weak to strong — logged here for intellectual honesty about the progression.*
